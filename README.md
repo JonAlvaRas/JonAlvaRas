@@ -1,16 +1,19 @@
-## Hi there 👋
+###Jonás Alvarez
 
-<!--
-**JonAlvaRas/JonAlvaRas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Informática.
 
-Here are some ideas to get you started:
+- **Actualmente aprendiendo:** C#, Unity y flujos de trabajo en GitHub.
+- **Experiencia previa:** Proyectos académicos en C, Java e ingeniería de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tecnologías y herramientas
+
+- **Lenguajes:** C, Java, C#
+- **Intereses:** Desarrollo de software, sistemas y videojuegos
+
+---
+
+### Contacto
+
+- Email: jonyalvarez63@gmail.com
